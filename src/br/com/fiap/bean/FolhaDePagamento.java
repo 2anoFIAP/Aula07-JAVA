@@ -7,11 +7,11 @@ public class FolhaDePagamento {
     public double valorPlanoDeSaude;
 
     public void calcularSalarioLiquido(){
-        salarioBruto = 100000;
-        numeroDeDependentes = 4;
-        descontoINSS = 20;
-        valorPlanoDeSaude = 500 * (numeroDeDependentes);
+        descontoINSS = salarioBruto * 0.10;
 
-        double resultadoLiquido = salarioBruto - (valorPlanoDeSaude) * (descontoINSS/100);
+        valorPlanoDeSaude = numeroDeDependentes * 100;
+
+        double salarioLiquido = salarioBRuto - descontoINSS - valorPlanoDeSaude;
+        return salarioLiquido;
     }
 }
